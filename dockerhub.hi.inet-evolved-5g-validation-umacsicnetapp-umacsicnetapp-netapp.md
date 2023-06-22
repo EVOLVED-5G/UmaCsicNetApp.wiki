@@ -197,4 +197,4 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-06-21
+Date: 2023-06-22
