@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 2 |
-| HIGH | 16 |
-| MEDIUM | 27 |
-| LOW | 132 |
+| HIGH | 15 |
+| MEDIUM | 28 |
+| LOW | 138 |
 | UNKNOWN | 1 |
 
 ***
@@ -30,7 +30,6 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|6.1.27-1||
-|HIGH|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode() in fs/gfs2/super.c|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.36.0-7||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
@@ -53,6 +52,7 @@
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|sleeping function called from an invalid context in gsmld_write|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|race condition between HCIUARTSETPROTO and HCIUARTGETPROTO in hci_uart_tty_ioctl|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|blocking operation in dvb_frontend_get_event and wait_event_interruptible|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3317](https://nvd.nist.gov/vuln/detail/CVE-2023-3317)|use-after-free in wifi  mt7921 fw features query|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|6.1.27-1||
@@ -113,7 +113,13 @@
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl3|3.0.9-1||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libstdc++6|12.2.0-14||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libsystemd0|252.6-1||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|252.6-1||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|252.6-1||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|252.6-1||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|252.6-1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.38.1-5+b1||
 |LOW|[CVE-2004-0230](https://nvd.nist.gov/vuln/detail/CVE-2004-0230)|TCP, when using a large Window Size, makes it easier for remote attack ...|linux-libc-dev|6.1.27-1||
 |LOW|[CVE-2005-3660](https://nvd.nist.gov/vuln/detail/CVE-2005-3660)|Linux kernel 2.4 and 2.6 allows attackers to cause a denial of service ...|linux-libc-dev|6.1.27-1||
@@ -197,4 +203,4 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-06-22
+Date: 2023-06-23
