@@ -48,7 +48,7 @@
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1s-r0|1.1.1t-r0|
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1s-r0|1.1.1t-r1|
 |HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1s-r0|1.1.1u-r0|
-|HIGH|[CVE-2022-24894](https://nvd.nist.gov/vuln/detail/CVE-2022-24894)|Symfony is a PHP framework for web and console applications and a set  ...|symfony/http-kernel|v5.4.12|5.1.0, 5.2.0, 5.4.0, 5.4.20, 2.4.0, 2.6.0, 3.3.0, 3.4.0, 6.0.20, 2.1.0, 2.5.0, 3.0.0, 3.2.0, 4.3.0, 2.8.0, 4.0.0, 4.1.0, 2.3.0, 5.3.0, 6.2.6, 2.2.0, 4.2.0, 4.4.50, 2.7.0, 4.4.0, 6.1.12, 3.1.0|
+|HIGH|[CVE-2022-24894](https://nvd.nist.gov/vuln/detail/CVE-2022-24894)|Symfony is a PHP framework for web and console applications and a set  ...|symfony/http-kernel|v5.4.12|2.5.0, 3.1.0, 3.2.0, 5.4.0, 2.6.0, 3.4.0, 2.3.0, 6.0.20, 4.4.0, 5.4.20, 3.3.0, 2.4.0, 4.2.0, 5.2.0, 6.1.12, 2.8.0, 4.0.0, 6.2.6, 2.1.0, 3.0.0, 4.4.50, 5.3.0, 4.3.0, 5.1.0, 2.2.0, 2.7.0, 4.1.0|
 |MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|curl|7.83.1-r4|7.83.1-r5|
 |MEDIUM|[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)|HSTS amnesia with --parallel|curl|7.83.1-r4|7.83.1-r6|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.83.1-r4|7.83.1-r6|
@@ -76,4 +76,4 @@
 |LOW|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git|2.36.4-r0|2.36.6-r0|
 |LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl|7.83.1-r5|8.1.0-r0|
 ***
-Date: 2023-06-23
+Date: 2023-06-26

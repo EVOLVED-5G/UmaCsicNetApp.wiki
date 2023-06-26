@@ -7,10 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 2 |
-| HIGH | 15 |
+| HIGH | 16 |
 | MEDIUM | 28 |
 | LOW | 138 |
-| UNKNOWN | 1 |
 
 ***
 
@@ -30,6 +29,7 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|out-of-bounds write in fl_set_geneve_opt()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.36.0-7||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
@@ -201,6 +201,5 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
-|UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-06-23
+Date: 2023-06-26

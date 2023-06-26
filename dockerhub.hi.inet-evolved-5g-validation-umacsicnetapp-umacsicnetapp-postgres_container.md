@@ -128,4 +128,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.1.0|1.1.5|
 ***
-Date: 2023-06-23
+Date: 2023-06-26
