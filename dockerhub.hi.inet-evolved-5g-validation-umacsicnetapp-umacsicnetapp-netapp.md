@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 2 |
-| HIGH | 16 |
-| MEDIUM | 28 |
+| HIGH | 22 |
+| MEDIUM | 22 |
 | LOW | 138 |
 
 ***
@@ -29,7 +29,13 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|out-of-bounds write in fl_set_geneve_opt()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|race condition leading to use-after-free in cedrus_remove()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|race condition leading to use-after-free in rkvdec_remove()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.36.0-7||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
@@ -53,14 +59,8 @@
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|race condition between HCIUARTSETPROTO and HCIUARTGETPROTO in hci_uart_tty_ioctl|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|blocking operation in dvb_frontend_get_event and wait_event_interruptible|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3317](https://nvd.nist.gov/vuln/detail/CVE-2023-3317)|use-after-free in wifi  mt7921 fw features query|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|race condition leading to use-after-free in cedrus_remove()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|race condition leading to use-after-free in rkvdec_remove()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
 |MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.6.1||
@@ -202,4 +202,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 ***
-Date: 2023-06-27
+Date: 2023-06-28
