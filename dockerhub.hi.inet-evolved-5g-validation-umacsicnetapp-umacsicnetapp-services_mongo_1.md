@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | HIGH | 2 |
-| MEDIUM | 99 |
+| MEDIUM | 105 |
 | LOW | 49 |
 
 ***
@@ -18,7 +18,7 @@
 |---|---|---|---|---|---|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.17|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.17|
-|MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|ca-certificates|20211016~20.04.1|20211016ubuntu0.20.04.1|
+|MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|untrusted root certificates|ca-certificates|20211016~20.04.1|20211016ubuntu0.20.04.1|
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
@@ -100,9 +100,15 @@
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.19|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libsystemd0|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libsystemd0|245.4-4ubuntu3.18||
+|MEDIUM|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libsystemd0|245.4-4ubuntu3.18||
+|MEDIUM|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libsystemd0|245.4-4ubuntu3.18||
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libudev1|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
+|MEDIUM|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|245.4-4ubuntu3.18||
+|MEDIUM|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|245.4-4ubuntu3.18||
+|MEDIUM|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|245.4-4ubuntu3.18||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-41916](https://nvd.nist.gov/vuln/detail/CVE-2022-41916)|Heimdal is an implementation of ASN.1/DER, PKIX, and Kerberos. Version ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.2|
@@ -115,7 +121,7 @@
 |MEDIUM|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.17|
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.19|
-|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.30.0-9ubuntu0.3|5.30.0-9ubuntu0.4|
+|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.30.0-9ubuntu0.3|5.30.0-9ubuntu0.4|
 |MEDIUM|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|1.30+dfsg-7ubuntu0.20.04.2|1.30+dfsg-7ubuntu0.20.04.3|
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3ubuntu2||
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.19-3ubuntu2.2||
@@ -135,14 +141,14 @@
 |LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|SFTP path ~ resolving discrepancy|libcurl4|7.68.0-1ubuntu2.13|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl4|7.68.0-1ubuntu2.13|7.68.0-1ubuntu2.18|
 |LOW|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|libcurl4|7.68.0-1ubuntu2.13|7.68.0-1ubuntu2.18|
-|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.68.0-1ubuntu2.13||
-|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.13||
+|LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.68.0-1ubuntu2.13|7.68.0-1ubuntu2.19|
+|LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.68.0-1ubuntu2.13|7.68.0-1ubuntu2.19|
 |LOW|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.4-2|2.4.49+dfsg-2ubuntu1.9||
 |LOW|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-common|2.4.49+dfsg-2ubuntu1.9||
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses6|6.2-0ubuntu2|6.2-0ubuntu2.1|
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses6|6.2-0ubuntu2|6.2-0ubuntu2.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libncurses6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw6|6.2-0ubuntu2|6.2-0ubuntu2.1|
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncursesw6|6.2-0ubuntu2|6.2-0ubuntu2.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libncursesw6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-modules|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-modules-bin|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-runtime|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
@@ -153,18 +159,18 @@
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|libsystemd0|245.4-4ubuntu3.18||
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |LOW|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|libudev1|245.4-4ubuntu3.18||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.8.1-1ubuntu5.20.04.2||
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|login|1:4.8.1-1ubuntu5.20.04.2||
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-base|6.2-0ubuntu2|6.2-0ubuntu2.1|
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.2-0ubuntu2|6.2-0ubuntu2.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|ncurses-base|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.2-0ubuntu2|6.2-0ubuntu2.1|
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.2-0ubuntu2|6.2-0ubuntu2.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|ncurses-bin|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |LOW|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.8.1-1ubuntu5.20.04.2||
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.8.1-1ubuntu5.20.04.2||
 ***
-Date: 2023-06-28
+Date: 2023-07-22
