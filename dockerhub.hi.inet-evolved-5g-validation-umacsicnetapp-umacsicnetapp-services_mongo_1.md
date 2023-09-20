@@ -8,7 +8,7 @@
 |---|---|
 | HIGH | 2 |
 | MEDIUM | 105 |
-| LOW | 49 |
+| LOW | 51 |
 
 ***
 
@@ -22,6 +22,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|krb5-locales|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-locales|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-41916](https://nvd.nist.gov/vuln/detail/CVE-2022-41916)|Heimdal is an implementation of ASN.1/DER, PKIX, and Kerberos. Version ...|libasn1-8-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.2|
@@ -36,6 +37,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libgssapi-krb5-2|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-41916](https://nvd.nist.gov/vuln/detail/CVE-2022-41916)|Heimdal is an implementation of ASN.1/DER, PKIX, and Kerberos. Version ...|libgssapi3-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.2|
@@ -69,6 +71,7 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libk5crypto3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libk5crypto3|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-41916](https://nvd.nist.gov/vuln/detail/CVE-2022-41916)|Heimdal is an implementation of ASN.1/DER, PKIX, and Kerberos. Version ...|libkrb5-26-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.2|
@@ -78,10 +81,13 @@
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5-3|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5-3|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2021-36222](https://nvd.nist.gov/vuln/detail/CVE-2021-36222)|krb5: Sending a request containing PA-ENCRYPTED-CHALLENGE padata element without using FAST could re|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2021-37750](https://nvd.nist.gov/vuln/detail/CVE-2021-37750)|krb5: NULL pointer dereference in process_tgs_req() in kdc/do_tgs_req.c via a FAST inner body that l|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.3|
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.17-6ubuntu4.1|1.17-6ubuntu4.2|
+|MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|libkrb5support0|1.17-6ubuntu4.1||
 |MEDIUM|[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)|integer overflow to code execution|libksba8|1.3.5-2ubuntu0.20.04.1|1.3.5-2ubuntu0.20.04.2|
+|MEDIUM|[CVE-2020-22916](https://nvd.nist.gov/vuln/detail/CVE-2020-22916)|Denial of service via decompression of crafted file|liblzma5|5.2.4-1ubuntu1.1||
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncurses6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)|nghttp2: overly large SETTINGS frames can lead to DoS|libnghttp2-14|1.40.0-1build1|1.40.0-1ubuntu0.1|
@@ -100,15 +106,9 @@
 |MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.19|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libsystemd0|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
-|MEDIUM|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libsystemd0|245.4-4ubuntu3.18||
-|MEDIUM|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libsystemd0|245.4-4ubuntu3.18||
-|MEDIUM|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libsystemd0|245.4-4ubuntu3.18||
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2-0ubuntu2|6.2-0ubuntu2.1|
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libudev1|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|245.4-4ubuntu3.18|245.4-4ubuntu3.20|
-|MEDIUM|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|245.4-4ubuntu3.18||
-|MEDIUM|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|245.4-4ubuntu3.18||
-|MEDIUM|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|245.4-4ubuntu3.18||
 |MEDIUM|[CVE-2021-44758](https://nvd.nist.gov/vuln/detail/CVE-2021-44758)|Heimdal before 7.7.1 allows attackers to cause a NULL pointer derefere ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-3437](https://nvd.nist.gov/vuln/detail/CVE-2022-3437)|samba: heap buffer overflow in GSSAPI unwrap_des() and unwrap_des3() routines of Heimdal|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.3|
 |MEDIUM|[CVE-2022-41916](https://nvd.nist.gov/vuln/detail/CVE-2022-41916)|Heimdal is an implementation of ASN.1/DER, PKIX, and Kerberos. Version ...|libwind0-heimdal|7.7.0+dfsg-1ubuntu1.1|7.7.0+dfsg-1ubuntu1.2|
@@ -153,7 +153,8 @@
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-modules-bin|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam-runtime|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
 |LOW|[CVE-2022-28321](https://nvd.nist.gov/vuln/detail/CVE-2022-28321)|pam: authentication bypass for SSH logins|libpam0g|1.3.1-5ubuntu4.3|1.3.1-5ubuntu4.4|
-|LOW|[CVE-2017-11164](https://nvd.nist.gov/vuln/detail/CVE-2017-11164)|pcre: OP_KETRMAX feature in the match function in pcre_exec.c|libpcre3|2:8.39-12ubuntu0.1||
+|LOW|[CVE-2017-11164](https://nvd.nist.gov/vuln/detail/CVE-2017-11164)|OP_KETRMAX feature in the match function in pcre_exec.c|libpcre3|2:8.39-12ubuntu0.1||
+|LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|libprocps8|2:3.3.16-1ubuntu2.3||
 |LOW|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
@@ -172,5 +173,6 @@
 |LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.1f-1ubuntu2.16|1.1.1f-1ubuntu2.18|
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.8.1-1ubuntu5.20.04.2||
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.8.1-1ubuntu5.20.04.2||
+|LOW|[CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016)|ps buffer overflow|procps|2:3.3.16-1ubuntu2.3||
 ***
-Date: 2023-07-22
+Date: 2023-09-20
