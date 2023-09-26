@@ -105,4 +105,4 @@
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 |LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
 ***
-Date: 2023-09-25
+Date: 2023-09-26
