@@ -20,6 +20,6 @@
 |low|Dominios expuestos|    - umacsic-nef.apps.ocp-epg.hi.inet|[k8s/netapp/deployment.yaml](https://github.com/Telefonica/Evolved5g-UmaCsicNetApp/blob/84b1430df18a3bdd04699c33724fadaae45ee896/k8s/netapp/deployment.yaml#L124-L124)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-UmaCsicNetApp/commit/84b1430df18a3bdd04699c33724fadaae45ee896)|Evolved5G|2023-09-26 09:31|
 |low|Dominios expuestos|  - umacsic-capif.apps.ocp-epg.hi.inet|[k8s/netapp/deployment.yaml](https://github.com/Telefonica/Evolved5g-UmaCsicNetApp/blob/84b1430df18a3bdd04699c33724fadaae45ee896/k8s/netapp/deployment.yaml#L125-L125)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-UmaCsicNetApp/commit/84b1430df18a3bdd04699c33724fadaae45ee896)|Evolved5G|2023-09-26 09:31|
 ***
-Date: 2023-10-30
+Date: 2023-10-31
 
 
